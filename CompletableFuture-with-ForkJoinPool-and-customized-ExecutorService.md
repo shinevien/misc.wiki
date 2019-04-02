@@ -14,6 +14,7 @@ Thread.sleep(4000);
 ```
 
 #2. commonPool
+API FYI: https://blog.csdn.net/coffeelifelau/article/details/53908072
 
 public static ForkJoinPool commonPool()
 
