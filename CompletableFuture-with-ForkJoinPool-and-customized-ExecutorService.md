@@ -1,4 +1,4 @@
-# 1. FYI from answer: https://stackoverflow.com/questions/54035090/behaviour-of-forkjoinpool-in-completablefuture-supplyasync
+#1. FYI from answer: https://stackoverflow.com/questions/54035090/behaviour-of-forkjoinpool-in-completablefuture-supplyasync
 
 
 
@@ -13,7 +13,7 @@ So, one solution would be to keep the main thread waiting for few seconds until 
 Thread.sleep(4000);
 ```
 
-# 2. commonPool
+#2. commonPool
 
 public static ForkJoinPool commonPool()
 
